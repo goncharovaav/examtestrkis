@@ -1,0 +1,11 @@
+{% extends "app/base.html" %}
+{% block title %} index {% endblock %}
+
+{% block content %}
+<h1>HELLO WORLD</h1>
+{% if user.is_authenticated %}
+    <h3>Username {{ user.username }}</h3>
+{% endif %}
+<a href="{% url 'login' %}">Войди сука</a>
+<a href="{% url 'register' %}">Зарегайся даун</a>
+{% endblock %}
